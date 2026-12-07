@@ -1495,6 +1495,7 @@ html:not(.js) .passo__no {
   font-size: .86rem;
   color: rgba(255, 255, 255, .6);
 }
+.rodape__credito { white-space: nowrap; }
 
 /* ---------- Flutuantes ---------- */
 .whats-flutua {
